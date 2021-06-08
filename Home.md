@@ -18,7 +18,7 @@ This is a proposed roadmap for Scikit-build. This will likely depend on funding,
 * Add a cookiecutter to make it easy to setup a new project combining Python and C++, similar to gh:scikit-hep/cookie
 * Work on expanded documentation, updating and writing tutorials
 * Add some static typing, at least externally. (Full static typing is tricky when still supporting Python 2).
-* Use standard PyTest idioms like composable fixtures to make testing simpler and easier - could make it easier to test installs.
+* Use standard PyTest idioms like composable fixtures to make testing simpler and easier - could make it easier to test installs, for example.
 
 
 ## Long-term goals
