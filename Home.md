@@ -12,6 +12,7 @@ This is a proposed roadmap for Scikit-build. This will likely depend on funding,
 ## Mid-term goals
 
 * Update for newer CMake features, like dual-support for FindPython.
+* Drop EOL versions of Python (2.7 and 3.5).
 * Work on trying to fix caching or documenting deficiencies/workarounds, `pip install -e` does not work, I believe, and regular pip install no longer allows caching.
 * Avoid usage of distutils (deprecated and to be removed in Python 3.12), try to minimize usage of setuptools internals where reasonable to do so.
 * Refactor and split up code for easier future maintenance.
