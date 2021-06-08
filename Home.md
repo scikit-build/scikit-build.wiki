@@ -24,6 +24,6 @@ This is a proposed roadmap for Scikit-build. This will likely depend on funding,
 
 * Support setup.cfg configuration as well, just like normal setuptools.
 * Add a PEP 517 backend, which would take configuration from PEP 621 / `[tool.scikit-build]`, and would be run entirely through CMakeLists.txt, no setup.py required.
-* Add extension discovery system, probably based on entrypoints, allowing projects (pybind11 to start) to broadcast that they have a CMake file. Could create ecosystem of PyPI projects that provide CMake interfaces!
+* Add extension discovery system, probably based on entrypoints, allowing projects (pybind11 to start) to broadcast that they have a CMake package configuration file. Could create ecosystem of PyPI projects that provide CMake interfaces!
 * Investigate the possibility of a Poetry plugin or other integration.
 
