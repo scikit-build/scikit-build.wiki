@@ -5,9 +5,9 @@ This is a proposed roadmap for Scikit-build. This will likely depend on funding,
 ## Short-term goals
 
 * [x] Work on CI testing, moving the CI to GitHub Actions (or Azure, anything but Travis, but GHA is the cleanest/most maintainable).
-* [ ] Work on CI building, probably using cibuildwheel, and allow downloading wheels for testing.
-* [ ] Add extended code quality checks, like black, flake8, using pre-commit to run checks.
-* [ ] Fix outstanding issues, like Apple Silicon support, MSVC 2019 support. Many of these can be addressed by reviewing existing PRs.
+* [x] Work on CI building, probably using cibuildwheel, and allow downloading wheels for testing.
+* [x] Add extended code quality checks, like black, flake8, using pre-commit to run checks.
+* [x] Fix outstanding issues, like Apple Silicon support, MSVC 2019 support. Many of these can be addressed by reviewing existing PRs.
 
 ## Mid-term goals
 
@@ -25,7 +25,7 @@ This is a proposed roadmap for Scikit-build. This will likely depend on funding,
 ## Long-term goals
 
 * [ ] Support setup.cfg configuration as well, just like normal setuptools.
-* [ ] Add a PEP 517 backend, which would take configuration from PEP 621 / `[tool.scikit-build]`, and would be run entirely through CMakeLists.txt, no setup.py required.
+* [ ] Add a PEP 517 backend, which would take configuration from PEP 621 / `[tool.scikit-build]`, and would be run entirely through CMakeLists.txt, no setup.py required. Ensure PEP 660 is supported (new in Pip 21.3).
 * [ ] Add extension discovery system, probably based on entrypoints, allowing projects (pybind11 to start) to broadcast that they have a CMake package configuration file. Could create ecosystem of PyPI/Conda projects that provide CMake interfaces!
 * [ ] Investigate the possibility of a Poetry plugin or other integration.
 
