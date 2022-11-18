@@ -5,7 +5,10 @@ This is a proposed roadmap for Scikit-build during 2022-2025, during support of 
 
 ## Some smaller work items for scikit-build classic
 
-* [ ] Use standard PyTest idioms like composable fixtures to make testing simpler and easier - could make it easier to test installs, for example.
+* [ ] Support pytest 7.2+
+* [ ] Use standard pytest idioms like composable fixtures to make testing simpler and easier.
+* [ ] Remove unsupported features, like easy-install
+
 
 ## The next generation Scikit-build
 
@@ -44,16 +47,13 @@ Some known missing features that will be developed soon:
 Once this is ready, classic scikit-build will move to using scikit-build-core. This will provide _some_ of the benefits for classic scikit-build core users (but not all, users should directly use scikit-build-core in their pyproject.toml's for all benefits). This would solve some long-standing feature requests, like supporting setup.cfg / pyproject.toml. This will happen in Scikit-build 1.0.
 
 
-## Mid-term goals
-
-
-* [ ] Add a cookiecutter to make it easy to setup a new project combining Python and C++, similar to gh:scikit-hep/cookie
-* [ ] Work on expanded documentation, updating and writing tutorials
-* [ ] Work on new website
 
 
 ## Other plans
 
 
+* [ ] Add a cookiecutter to make it easy to setup a new project combining Python and C++, similar to gh:scikit-hep/cookie
+* [ ] Work on expanded documentation, updating and writing tutorials
+* [ ] Work on new website
 * [ ] Add extension discovery system, probably based on entrypoints, allowing projects (pybind11 to start) to broadcast that they have a CMake package configuration file. Could create ecosystem of PyPI/Conda projects that provide CMake interfaces!
 * [ ] Work on an extensionlib PEP for generalized build plugins.
