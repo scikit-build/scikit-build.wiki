@@ -11,14 +11,14 @@ This is a proposed roadmap for Scikit-build. This will likely depend on funding,
 
 ## Mid-term goals
 
-* [ ] Update for newer CMake features, like dual-support for FindPython.
-* [ ] Drop EOL versions of Python (2.7 and 3.5). This will be on or before Jan 1, 2022.
+* [x] Update for newer CMake features, like dual-support for FindPython.
+* [x] Drop EOL versions of Python (2.7 and 3.5). This will be on or before Jan 1, 2022.
 * [ ] Work on trying to fix caching or documenting deficiencies/workarounds, `pip install -e` does not work, I believe, and regular pip install no longer allows caching.
 * [ ] Avoid usage of distutils (deprecated and to be removed in Python 3.12), try to minimize usage of setuptools internals where reasonable to do so.
 * [ ] Refactor and split up code for easier future maintenance.
 * [ ] Add a cookiecutter to make it easy to setup a new project combining Python and C++, similar to gh:scikit-hep/cookie
 * [ ] Work on expanded documentation, updating and writing tutorials
-* [ ] Add some static typing, at least externally. (Full static typing is tricky when still supporting Python 2).
+* [x] Add some static typing, at least externally. (Full static typing is tricky when still supporting Python 2).
 * [ ] Use standard PyTest idioms like composable fixtures to make testing simpler and easier - could make it easier to test installs, for example.
 
 
